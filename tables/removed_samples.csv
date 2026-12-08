@@ -1,0 +1,7 @@
+"patient","reason"
+"TCGA-B0-5703","failed >= 2 QC metrics"
+"TCGA-B0-5706","failed >= 2 QC metrics"
+"TCGA-B8-4619","tumour/normal swap"
+"TCGA-CJ-5679","failed >= 2 QC metrics"
+"TCGA-CJ-5681","tumour/normal swap"
+"TCGA-CW-5591","tumour/normal swap"
